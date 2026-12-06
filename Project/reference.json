@@ -1,0 +1,1281 @@
+{
+  "audit": [
+    184,
+    181,
+    180,
+    180,
+    60
+  ],
+  "All": {
+    "subjects": [
+      {
+        "subject": "Databases",
+        "mean": 71.39
+      },
+      {
+        "subject": "Networks",
+        "mean": 69.67
+      },
+      {
+        "subject": "Statistics",
+        "mean": 63.6
+      }
+    ],
+    "students": [
+      {
+        "dept": "CSE",
+        "student": "CSE12",
+        "courses": 3,
+        "points": 2667,
+        "att_sum": 280,
+        "mean": 88.9,
+        "support": 0,
+        "rank": 1
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE17",
+        "courses": 3,
+        "points": 2667,
+        "att_sum": 267,
+        "mean": 88.9,
+        "support": 0,
+        "rank": 1
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE05",
+        "courses": 3,
+        "points": 2666,
+        "att_sum": 277,
+        "mean": 88.87,
+        "support": 0,
+        "rank": 2
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE14",
+        "courses": 3,
+        "points": 2640,
+        "att_sum": 267,
+        "mean": 88.0,
+        "support": 0,
+        "rank": 3
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE06",
+        "courses": 3,
+        "points": 2619,
+        "att_sum": 265,
+        "mean": 87.3,
+        "support": 0,
+        "rank": 4
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE04",
+        "courses": 3,
+        "points": 2574,
+        "att_sum": 260,
+        "mean": 85.8,
+        "support": 0,
+        "rank": 5
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE12",
+        "courses": 3,
+        "points": 2557,
+        "att_sum": 278,
+        "mean": 85.23,
+        "support": 0,
+        "rank": 6
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE12",
+        "courses": 3,
+        "points": 2524,
+        "att_sum": 251,
+        "mean": 84.13,
+        "support": 0,
+        "rank": 7
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE01",
+        "courses": 3,
+        "points": 2520,
+        "att_sum": 261,
+        "mean": 84.0,
+        "support": 0,
+        "rank": 8
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE16",
+        "courses": 3,
+        "points": 2509,
+        "att_sum": 265,
+        "mean": 83.63,
+        "support": 0,
+        "rank": 9
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE04",
+        "courses": 3,
+        "points": 2497,
+        "att_sum": 294,
+        "mean": 83.23,
+        "support": 0,
+        "rank": 10
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE16",
+        "courses": 3,
+        "points": 2463,
+        "att_sum": 257,
+        "mean": 82.1,
+        "support": 0,
+        "rank": 11
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE20",
+        "courses": 3,
+        "points": 2453,
+        "att_sum": 261,
+        "mean": 81.77,
+        "support": 0,
+        "rank": 12
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE08",
+        "courses": 3,
+        "points": 2420,
+        "att_sum": 252,
+        "mean": 80.67,
+        "support": 0,
+        "rank": 13
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE15",
+        "courses": 3,
+        "points": 2418,
+        "att_sum": 245,
+        "mean": 80.6,
+        "support": 0,
+        "rank": 14
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE15",
+        "courses": 3,
+        "points": 2404,
+        "att_sum": 273,
+        "mean": 80.13,
+        "support": 0,
+        "rank": 15
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE02",
+        "courses": 3,
+        "points": 2400,
+        "att_sum": 255,
+        "mean": 80.0,
+        "support": 0,
+        "rank": 16
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE09",
+        "courses": 3,
+        "points": 2395,
+        "att_sum": 260,
+        "mean": 79.83,
+        "support": 0,
+        "rank": 17
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE07",
+        "courses": 3,
+        "points": 2389,
+        "att_sum": 242,
+        "mean": 79.63,
+        "support": 0,
+        "rank": 18
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE03",
+        "courses": 3,
+        "points": 2367,
+        "att_sum": 262,
+        "mean": 78.9,
+        "support": 0,
+        "rank": 19
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE07",
+        "courses": 3,
+        "points": 2358,
+        "att_sum": 240,
+        "mean": 78.6,
+        "support": 0,
+        "rank": 20
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE17",
+        "courses": 3,
+        "points": 2329,
+        "att_sum": 232,
+        "mean": 77.63,
+        "support": 0,
+        "rank": 21
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE02",
+        "courses": 3,
+        "points": 2303,
+        "att_sum": 267,
+        "mean": 76.77,
+        "support": 0,
+        "rank": 22
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE09",
+        "courses": 3,
+        "points": 2266,
+        "att_sum": 275,
+        "mean": 75.53,
+        "support": 0,
+        "rank": 23
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE19",
+        "courses": 3,
+        "points": 2260,
+        "att_sum": 244,
+        "mean": 75.33,
+        "support": 0,
+        "rank": 24
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE01",
+        "courses": 3,
+        "points": 2238,
+        "att_sum": 256,
+        "mean": 74.6,
+        "support": 0,
+        "rank": 25
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE06",
+        "courses": 3,
+        "points": 2185,
+        "att_sum": 253,
+        "mean": 72.83,
+        "support": 0,
+        "rank": 26
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE13",
+        "courses": 3,
+        "points": 2165,
+        "att_sum": 267,
+        "mean": 72.17,
+        "support": 0,
+        "rank": 27
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE10",
+        "courses": 3,
+        "points": 2152,
+        "att_sum": 251,
+        "mean": 71.73,
+        "support": 0,
+        "rank": 28
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE20",
+        "courses": 3,
+        "points": 2120,
+        "att_sum": 221,
+        "mean": 70.67,
+        "support": 1,
+        "rank": 29
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE18",
+        "courses": 3,
+        "points": 2056,
+        "att_sum": 257,
+        "mean": 68.53,
+        "support": 0,
+        "rank": 30
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE16",
+        "courses": 3,
+        "points": 2035,
+        "att_sum": 229,
+        "mean": 67.83,
+        "support": 0,
+        "rank": 31
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE04",
+        "courses": 3,
+        "points": 2028,
+        "att_sum": 235,
+        "mean": 67.6,
+        "support": 0,
+        "rank": 32
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE06",
+        "courses": 3,
+        "points": 1998,
+        "att_sum": 237,
+        "mean": 66.6,
+        "support": 0,
+        "rank": 33
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE08",
+        "courses": 3,
+        "points": 1972,
+        "att_sum": 237,
+        "mean": 65.73,
+        "support": 0,
+        "rank": 34
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE10",
+        "courses": 3,
+        "points": 1965,
+        "att_sum": 226,
+        "mean": 65.5,
+        "support": 0,
+        "rank": 35
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE05",
+        "courses": 3,
+        "points": 1935,
+        "att_sum": 232,
+        "mean": 64.5,
+        "support": 0,
+        "rank": 36
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE02",
+        "courses": 3,
+        "points": 1897,
+        "att_sum": 243,
+        "mean": 63.23,
+        "support": 0,
+        "rank": 37
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE18",
+        "courses": 3,
+        "points": 1811,
+        "att_sum": 225,
+        "mean": 60.37,
+        "support": 0,
+        "rank": 38
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE18",
+        "courses": 3,
+        "points": 1805,
+        "att_sum": 243,
+        "mean": 60.17,
+        "support": 0,
+        "rank": 39
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE11",
+        "courses": 3,
+        "points": 1776,
+        "att_sum": 225,
+        "mean": 59.2,
+        "support": 0,
+        "rank": 40
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE17",
+        "courses": 3,
+        "points": 1733,
+        "att_sum": 224,
+        "mean": 57.77,
+        "support": 1,
+        "rank": 41
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE05",
+        "courses": 3,
+        "points": 1729,
+        "att_sum": 209,
+        "mean": 57.63,
+        "support": 1,
+        "rank": 42
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE09",
+        "courses": 3,
+        "points": 1705,
+        "att_sum": 235,
+        "mean": 56.83,
+        "support": 0,
+        "rank": 43
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE19",
+        "courses": 3,
+        "points": 1693,
+        "att_sum": 204,
+        "mean": 56.43,
+        "support": 1,
+        "rank": 44
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE13",
+        "courses": 3,
+        "points": 1682,
+        "att_sum": 211,
+        "mean": 56.07,
+        "support": 1,
+        "rank": 45
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE14",
+        "courses": 3,
+        "points": 1678,
+        "att_sum": 230,
+        "mean": 55.93,
+        "support": 0,
+        "rank": 46
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE11",
+        "courses": 3,
+        "points": 1654,
+        "att_sum": 215,
+        "mean": 55.13,
+        "support": 1,
+        "rank": 47
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE19",
+        "courses": 3,
+        "points": 1608,
+        "att_sum": 226,
+        "mean": 53.6,
+        "support": 0,
+        "rank": 48
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE07",
+        "courses": 3,
+        "points": 1589,
+        "att_sum": 207,
+        "mean": 52.97,
+        "support": 1,
+        "rank": 49
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE03",
+        "courses": 3,
+        "points": 1555,
+        "att_sum": 248,
+        "mean": 51.83,
+        "support": 0,
+        "rank": 50
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE01",
+        "courses": 3,
+        "points": 1550,
+        "att_sum": 236,
+        "mean": 51.67,
+        "support": 0,
+        "rank": 51
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE03",
+        "courses": 3,
+        "points": 1543,
+        "att_sum": 218,
+        "mean": 51.43,
+        "support": 1,
+        "rank": 52
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE10",
+        "courses": 3,
+        "points": 1440,
+        "att_sum": 220,
+        "mean": 48.0,
+        "support": 1,
+        "rank": 53
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE15",
+        "courses": 3,
+        "points": 1402,
+        "att_sum": 220,
+        "mean": 46.73,
+        "support": 1,
+        "rank": 54
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE14",
+        "courses": 3,
+        "points": 1352,
+        "att_sum": 201,
+        "mean": 45.07,
+        "support": 1,
+        "rank": 55
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE11",
+        "courses": 3,
+        "points": 1351,
+        "att_sum": 219,
+        "mean": 45.03,
+        "support": 1,
+        "rank": 56
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE20",
+        "courses": 3,
+        "points": 1276,
+        "att_sum": 218,
+        "mean": 42.53,
+        "support": 1,
+        "rank": 57
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE13",
+        "courses": 3,
+        "points": 1229,
+        "att_sum": 212,
+        "mean": 40.97,
+        "support": 1,
+        "rank": 58
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE08",
+        "courses": 3,
+        "points": 1222,
+        "att_sum": 219,
+        "mean": 40.73,
+        "support": 1,
+        "rank": 59
+      }
+    ]
+  },
+  "CSE": {
+    "subjects": [
+      {
+        "subject": "Databases",
+        "mean": 68.57
+      },
+      {
+        "subject": "Networks",
+        "mean": 68.0
+      },
+      {
+        "subject": "Statistics",
+        "mean": 63.19
+      }
+    ],
+    "students": [
+      {
+        "dept": "CSE",
+        "student": "CSE12",
+        "courses": 3,
+        "points": 2667,
+        "att_sum": 280,
+        "mean": 88.9,
+        "support": 0,
+        "rank": 1
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE16",
+        "courses": 3,
+        "points": 2463,
+        "att_sum": 257,
+        "mean": 82.1,
+        "support": 0,
+        "rank": 2
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE08",
+        "courses": 3,
+        "points": 2420,
+        "att_sum": 252,
+        "mean": 80.67,
+        "support": 0,
+        "rank": 3
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE07",
+        "courses": 3,
+        "points": 2389,
+        "att_sum": 242,
+        "mean": 79.63,
+        "support": 0,
+        "rank": 4
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE17",
+        "courses": 3,
+        "points": 2329,
+        "att_sum": 232,
+        "mean": 77.63,
+        "support": 0,
+        "rank": 5
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE02",
+        "courses": 3,
+        "points": 2303,
+        "att_sum": 267,
+        "mean": 76.77,
+        "support": 0,
+        "rank": 6
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE09",
+        "courses": 3,
+        "points": 2266,
+        "att_sum": 275,
+        "mean": 75.53,
+        "support": 0,
+        "rank": 7
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE06",
+        "courses": 3,
+        "points": 2185,
+        "att_sum": 253,
+        "mean": 72.83,
+        "support": 0,
+        "rank": 8
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE13",
+        "courses": 3,
+        "points": 2165,
+        "att_sum": 267,
+        "mean": 72.17,
+        "support": 0,
+        "rank": 9
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE10",
+        "courses": 3,
+        "points": 2152,
+        "att_sum": 251,
+        "mean": 71.73,
+        "support": 0,
+        "rank": 10
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE18",
+        "courses": 3,
+        "points": 2056,
+        "att_sum": 257,
+        "mean": 68.53,
+        "support": 0,
+        "rank": 11
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE04",
+        "courses": 3,
+        "points": 2028,
+        "att_sum": 235,
+        "mean": 67.6,
+        "support": 0,
+        "rank": 12
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE05",
+        "courses": 3,
+        "points": 1935,
+        "att_sum": 232,
+        "mean": 64.5,
+        "support": 0,
+        "rank": 13
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE11",
+        "courses": 3,
+        "points": 1776,
+        "att_sum": 225,
+        "mean": 59.2,
+        "support": 0,
+        "rank": 14
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE19",
+        "courses": 3,
+        "points": 1693,
+        "att_sum": 204,
+        "mean": 56.43,
+        "support": 1,
+        "rank": 15
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE01",
+        "courses": 3,
+        "points": 1550,
+        "att_sum": 236,
+        "mean": 51.67,
+        "support": 0,
+        "rank": 16
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE03",
+        "courses": 3,
+        "points": 1543,
+        "att_sum": 218,
+        "mean": 51.43,
+        "support": 1,
+        "rank": 17
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE15",
+        "courses": 3,
+        "points": 1402,
+        "att_sum": 220,
+        "mean": 46.73,
+        "support": 1,
+        "rank": 18
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE14",
+        "courses": 3,
+        "points": 1352,
+        "att_sum": 201,
+        "mean": 45.07,
+        "support": 1,
+        "rank": 19
+      },
+      {
+        "dept": "CSE",
+        "student": "CSE20",
+        "courses": 3,
+        "points": 1276,
+        "att_sum": 218,
+        "mean": 42.53,
+        "support": 1,
+        "rank": 20
+      }
+    ]
+  },
+  "ECE": {
+    "subjects": [
+      {
+        "subject": "Databases",
+        "mean": 69.28
+      },
+      {
+        "subject": "Networks",
+        "mean": 66.43
+      },
+      {
+        "subject": "Statistics",
+        "mean": 59.52
+      }
+    ],
+    "students": [
+      {
+        "dept": "ECE",
+        "student": "ECE17",
+        "courses": 3,
+        "points": 2667,
+        "att_sum": 267,
+        "mean": 88.9,
+        "support": 0,
+        "rank": 1
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE12",
+        "courses": 3,
+        "points": 2524,
+        "att_sum": 251,
+        "mean": 84.13,
+        "support": 0,
+        "rank": 2
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE04",
+        "courses": 3,
+        "points": 2497,
+        "att_sum": 294,
+        "mean": 83.23,
+        "support": 0,
+        "rank": 3
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE15",
+        "courses": 3,
+        "points": 2404,
+        "att_sum": 273,
+        "mean": 80.13,
+        "support": 0,
+        "rank": 4
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE07",
+        "courses": 3,
+        "points": 2358,
+        "att_sum": 240,
+        "mean": 78.6,
+        "support": 0,
+        "rank": 5
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE01",
+        "courses": 3,
+        "points": 2238,
+        "att_sum": 256,
+        "mean": 74.6,
+        "support": 0,
+        "rank": 6
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE20",
+        "courses": 3,
+        "points": 2120,
+        "att_sum": 221,
+        "mean": 70.67,
+        "support": 1,
+        "rank": 7
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE16",
+        "courses": 3,
+        "points": 2035,
+        "att_sum": 229,
+        "mean": 67.83,
+        "support": 0,
+        "rank": 8
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE06",
+        "courses": 3,
+        "points": 1998,
+        "att_sum": 237,
+        "mean": 66.6,
+        "support": 0,
+        "rank": 9
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE10",
+        "courses": 3,
+        "points": 1965,
+        "att_sum": 226,
+        "mean": 65.5,
+        "support": 0,
+        "rank": 10
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE02",
+        "courses": 3,
+        "points": 1897,
+        "att_sum": 243,
+        "mean": 63.23,
+        "support": 0,
+        "rank": 11
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE18",
+        "courses": 3,
+        "points": 1811,
+        "att_sum": 225,
+        "mean": 60.37,
+        "support": 0,
+        "rank": 12
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE05",
+        "courses": 3,
+        "points": 1729,
+        "att_sum": 209,
+        "mean": 57.63,
+        "support": 1,
+        "rank": 13
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE09",
+        "courses": 3,
+        "points": 1705,
+        "att_sum": 235,
+        "mean": 56.83,
+        "support": 0,
+        "rank": 14
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE13",
+        "courses": 3,
+        "points": 1682,
+        "att_sum": 211,
+        "mean": 56.07,
+        "support": 1,
+        "rank": 15
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE14",
+        "courses": 3,
+        "points": 1678,
+        "att_sum": 230,
+        "mean": 55.93,
+        "support": 0,
+        "rank": 16
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE19",
+        "courses": 3,
+        "points": 1608,
+        "att_sum": 226,
+        "mean": 53.6,
+        "support": 0,
+        "rank": 17
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE03",
+        "courses": 3,
+        "points": 1555,
+        "att_sum": 248,
+        "mean": 51.83,
+        "support": 0,
+        "rank": 18
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE11",
+        "courses": 3,
+        "points": 1351,
+        "att_sum": 219,
+        "mean": 45.03,
+        "support": 1,
+        "rank": 19
+      },
+      {
+        "dept": "ECE",
+        "student": "ECE08",
+        "courses": 3,
+        "points": 1222,
+        "att_sum": 219,
+        "mean": 40.73,
+        "support": 1,
+        "rank": 20
+      }
+    ]
+  },
+  "ISE": {
+    "subjects": [
+      {
+        "subject": "Databases",
+        "mean": 76.31
+      },
+      {
+        "subject": "Networks",
+        "mean": 74.59
+      },
+      {
+        "subject": "Statistics",
+        "mean": 68.1
+      }
+    ],
+    "students": [
+      {
+        "dept": "ISE",
+        "student": "ISE05",
+        "courses": 3,
+        "points": 2666,
+        "att_sum": 277,
+        "mean": 88.87,
+        "support": 0,
+        "rank": 1
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE14",
+        "courses": 3,
+        "points": 2640,
+        "att_sum": 267,
+        "mean": 88.0,
+        "support": 0,
+        "rank": 2
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE06",
+        "courses": 3,
+        "points": 2619,
+        "att_sum": 265,
+        "mean": 87.3,
+        "support": 0,
+        "rank": 3
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE04",
+        "courses": 3,
+        "points": 2574,
+        "att_sum": 260,
+        "mean": 85.8,
+        "support": 0,
+        "rank": 4
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE12",
+        "courses": 3,
+        "points": 2557,
+        "att_sum": 278,
+        "mean": 85.23,
+        "support": 0,
+        "rank": 5
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE01",
+        "courses": 3,
+        "points": 2520,
+        "att_sum": 261,
+        "mean": 84.0,
+        "support": 0,
+        "rank": 6
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE16",
+        "courses": 3,
+        "points": 2509,
+        "att_sum": 265,
+        "mean": 83.63,
+        "support": 0,
+        "rank": 7
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE20",
+        "courses": 3,
+        "points": 2453,
+        "att_sum": 261,
+        "mean": 81.77,
+        "support": 0,
+        "rank": 8
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE15",
+        "courses": 3,
+        "points": 2418,
+        "att_sum": 245,
+        "mean": 80.6,
+        "support": 0,
+        "rank": 9
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE02",
+        "courses": 3,
+        "points": 2400,
+        "att_sum": 255,
+        "mean": 80.0,
+        "support": 0,
+        "rank": 10
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE09",
+        "courses": 3,
+        "points": 2395,
+        "att_sum": 260,
+        "mean": 79.83,
+        "support": 0,
+        "rank": 11
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE03",
+        "courses": 3,
+        "points": 2367,
+        "att_sum": 262,
+        "mean": 78.9,
+        "support": 0,
+        "rank": 12
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE19",
+        "courses": 3,
+        "points": 2260,
+        "att_sum": 244,
+        "mean": 75.33,
+        "support": 0,
+        "rank": 13
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE08",
+        "courses": 3,
+        "points": 1972,
+        "att_sum": 237,
+        "mean": 65.73,
+        "support": 0,
+        "rank": 14
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE18",
+        "courses": 3,
+        "points": 1805,
+        "att_sum": 243,
+        "mean": 60.17,
+        "support": 0,
+        "rank": 15
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE17",
+        "courses": 3,
+        "points": 1733,
+        "att_sum": 224,
+        "mean": 57.77,
+        "support": 1,
+        "rank": 16
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE11",
+        "courses": 3,
+        "points": 1654,
+        "att_sum": 215,
+        "mean": 55.13,
+        "support": 1,
+        "rank": 17
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE07",
+        "courses": 3,
+        "points": 1589,
+        "att_sum": 207,
+        "mean": 52.97,
+        "support": 1,
+        "rank": 18
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE10",
+        "courses": 3,
+        "points": 1440,
+        "att_sum": 220,
+        "mean": 48.0,
+        "support": 1,
+        "rank": 19
+      },
+      {
+        "dept": "ISE",
+        "student": "ISE13",
+        "courses": 3,
+        "points": 1229,
+        "att_sum": 212,
+        "mean": 40.97,
+        "support": 1,
+        "rank": 20
+      }
+    ]
+  }
+}

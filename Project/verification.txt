@@ -1,0 +1,2 @@
+PASS: audit, all subjects, all student scores, ranks and flags match in all four scopes.
+Raw, valid, distinct, clean, complete students: [184, 181, 180, 180, 60]

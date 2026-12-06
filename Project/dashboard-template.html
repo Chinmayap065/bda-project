@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Academic performance | NIE Mysuru</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193836;background:#f6f6f1;font:16px Inter,"Segoe UI",Arial,sans-serif}main,header>div{width:min(1380px,94%);margin:auto}header{background:#133f3a;color:white;padding:22px 0}header>div,.title,.toolbar,nav,.stats,.controls{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header>div,.title,.toolbar{justify-content:space-between}.brand{font-weight:650;letter-spacing:.03em}.meta,small{font-size:13px}.title{margin:24px 0 18px}h1,h2,h3,p{margin:0}h1{font:600 clamp(30px,4vw,48px) Georgia,serif;letter-spacing:-.04em}h2{font:600 26px Georgia,serif}h3{font-size:17px}p{line-height:1.5}.muted,.hint{color:#506561}.hint{font-size:14px;margin:6px 0}nav{gap:8px;border-bottom:1px solid #c5d2cb;margin-bottom:18px;padding-bottom:8px}button,input,select{font:inherit;border:1px solid #a7bab3;border-radius:6px;padding:8px 12px;background:white;color:#173b38}button{cursor:pointer}nav button{border:0;background:transparent}nav button[aria-pressed=true]{background:#163f39;color:white}label{font-size:14px;font-weight:600}label select,label input{margin-left:6px}.stats{gap:12px;margin:12px 0 18px}.stat,article,.box{background:#fff;border:1px solid #d6ded8;border-radius:12px}.stat{flex:1;min-width:150px;padding:14px 20px}.stat b{display:block;font:600 36px Georgia,serif}.stat span{color:#506561;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}article,.box{padding:18px}article>p{font-size:13px;color:#526660}article .plot{height:246px}.insight{padding:16px 20px;background:#e6eee7;border-left:4px solid #277268;margin:16px 0 24px;line-height:1.55}.box{margin-bottom:16px}.controls{margin:18px 0 10px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}th,td{padding:10px;border-bottom:1px solid #e0e6e1}th{background:#f3f6f2;font-size:13px}.flag{color:#984721;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f1;padding:14px;line-height:1.5}details{margin:16px 0}summary{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b26d19}footer{margin:20px 0;color:#506561;font-size:13px}[hidden]{display:none!important}@media(max-width:880px){.grid{grid-template-columns:1fr}.title{align-items:flex-start}.stat{min-width:120px}.meta{display:none}}
+</style><script>/*PLOTLY*/</script></head><body><header><div><span class="brand">NIE Mysuru &nbsp; / &nbsp; Academic analytics</span><span class="meta">Experiential Learning 2026</span></div></header>
+<main><div class="title"><div><h1>Student academic performance</h1><p class="muted">Marks and attendance across three subjects in a synthetic teaching register.</p></div><label id="deptLabel">Department <select id="scope"><option>All</option><option>CSE</option><option>ECE</option><option>ISE</option></select></label></div>
+<nav aria-label="Dashboard views"><button data-view="overview" aria-pressed="true">Overview</button><button data-view="explorer" aria-pressed="false">Student explorer</button><button data-view="evidence" aria-pressed="false">Pipeline evidence</button></nav>
+<section id="overview"><div class="stats"><div class="stat"><span>Complete students</span><b id="count"></b></div><div class="stat"><span>Mean score / 100</span><b id="mean"></b></div><div class="stat"><span>For support review</span><b id="flagged"></b></div></div>
+<div class="grid"><article><h3>Subject averages</h3><p>Weighted exam and internal marks</p><div id="subjects" class="plot"></div></article><article><h3>Top three ranks</h3><p>Students with equal totals share a rank</p><div id="leaders" class="plot"></div></article><article><h3>Attendance and performance</h3><p>Orange points meet a review threshold</p><div id="scatter" class="plot"></div></article></div><p id="insight" class="insight"></p></section>
+<section id="explorer" class="box" hidden><h2>Student explorer</h2><p class="hint">Review applies below a mean score of 50 or mean attendance of 75%.</p><div class="controls"><label>Student ID <input id="query" type="search" placeholder="e.g. ECE20"></label><label>Show <select id="mode"><option value="all">All students</option><option value="review">Support review only</option></select></label></div><p id="matches" role="status" class="hint"></p><div class="scroll"><table><thead><tr><th>Rank</th><th>Student</th><th>Department</th><th>Score / 100</th><th>Attendance</th><th>Review reason</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section id="evidence" class="box" hidden><h2>Pipeline evidence</h2><p class="hint">Recorded results for the full register, from HDFS retrieval to independent verification.</p><div class="scroll"><table><thead><tr><th>Processing stage</th><th>Count</th><th>What was checked</th></tr></thead><tbody id="audit"></tbody></table></div><details id="verification"><summary>Independent SQLite check</summary><pre id="check"></pre></details><details><summary>HDFS command output</summary><pre id="hdfs"></pre></details></section><footer>Course score = 70% exam + 30% internal assessment. Each subject contributes equally to the student mean.</footer></main>
+<script>
+const payload=/*DATA*/;
+const byId=id=>document.getElementById(id);
+const scope=byId('scope'),query=byId('query'),mode=byId('mode');
+const group=()=>payload.data[scope.value];
+let view='overview';
+function fillTable(id,records){
+ const body=byId(id);body.replaceChildren();
+ for(const values of records){const row=body.insertRow();for(const value of values)row.insertCell().textContent=value}
+}
+function explorer(){
+ const match=query.value.trim().toUpperCase();
+ const filtered=group().students.filter(s=>s.student.includes(match)&&(mode.value==='all'||s.support));
+ byId('matches').textContent=filtered.length+' of '+group().students.length+' students'+(filtered.length?'':' · Clear the search or change the filter.');
+ fillTable('rows',filtered.map(s=>[s.rank,s.student,s.dept,s.mean.toFixed(2),(s.att_sum/3).toFixed(2)+'%',s.support?[s.points<1500?'Score':'',s.att_sum<225?'Attendance':''].filter(Boolean).join(' and '):'Within thresholds']));
+}
+function overview(){
+ const g=group(),n=g.students.length,flags=g.students.filter(s=>s.support).length;
+ byId('count').textContent=n;byId('flagged').textContent=flags;
+ byId('mean').textContent=(g.students.reduce((a,s)=>a+s.points,0)/(30*n)).toFixed(2);
+ const sorted=[...g.subjects].sort((a,b)=>a.mean-b.mean);
+ byId('insight').textContent=sorted[0].subject+' has the lowest subject average ('+sorted[0].mean.toFixed(2)+'). '+flags+' of '+n+' students meet a review threshold. Open Student explorer to see the reason for each case.';
+ ['subjects','leaders','scatter'].forEach((id,i)=>{
+ const layout={margin:{t:12,l:48,r:10,b:48},font:{family:'Segoe UI, Arial',color:'#193836'},yaxis:{range:[0,104],title:{text:'Score'},gridcolor:'#e5eae6'},xaxis:{automargin:true},showlegend:false};
+ if(i===2){layout.xaxis={title:{text:'Mean attendance (%)'},range:[40,101]};layout.shapes=[{type:'line',x0:75,x1:75,y0:0,y1:100},{type:'line',x0:40,x1:101,y0:50,y1:50}].map(s=>({...s,line:{color:'#a45b36',dash:'dot',width:1}}))}
+ Plotly.react(id,[payload.plots[scope.value][i]],layout,{responsive:true,displayModeBar:false});
+ });
+}
+function render(){for(const id of ['overview','explorer','evidence'])byId(id).hidden=id!==view;
+ byId('deptLabel').hidden=view==='evidence';
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+ if(view==='overview')overview();else if(view==='explorer')explorer();
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{view=b.dataset.view;render()});
+scope.onchange=render;query.oninput=explorer;mode.onchange=explorer;
+const stages=[['CSV input','All subject records received'],['Valid domains','ID, subject and numeric ranges'],['Distinct records','Exact duplicates removed'],['Unambiguous records','One record per student and subject'],['Complete students','Three distinct subjects per student']];
+fillTable('audit',stages.map(([name,rule],i)=>[name,payload.data.audit[i],rule]));
+byId('check').textContent=payload.verification;byId('hdfs').textContent=payload.hdfs;render();
+</script></body></html>

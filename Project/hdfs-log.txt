@@ -1,0 +1,78 @@
+Safe mode is OFF
+Found 1 items
+-rw-r--r--   1 hadoop supergroup       5561 2026-12-06 07:47 /academic/input/marks.csv
+           1            1               5561 /academic/input
+student,dept,subject,exam,internal,attendance
+CSE01,CSE,Databases,56,58,77
+CSE01,CSE,Networks,44,49,80
+CSE01,CSE,Statistics,52,55,79
+CSE02,CSE,Databases,89,88,89
+CSE02,CSE,Networks,76,70,94
+CSE02,CSE,Statistics,65,73,84
+CSE03,CSE,Databases,59,41,81
+CSE03,CSE,Networks,55,51,66
+CSE03,CSE,Statistics,46,49,71
+CSE04,CSE,Databases,73,73,88
+CSE04,CSE,Networks,58,67,70
+CSE04,CSE,Statistics,67,74,77
+CSE05,CSE,Databases,71,57,86
+CSE05,CSE,Networks,70,62,66
+CSE05,CSE,Statistics,57,64,80
+CSE06,CSE,Databases,68,74,89
+CSE06,CSE,Networks,78,77,74
+CSE06,CSE,Statistics,68,78,90
+CSE07,CSE,Databases,82,82,81
+CSE07,CSE,Networks,78,84,88
+CSE07,CSE,Statistics,75,82,73
+CSE08,CSE,Databases,82,75,76
+CSE08,CSE,Networks,86,74,97
+CSE08,CSE,Statistics,77,86,79
+CSE09,CSE,Databases,76,68,92
+CSE
+Connecting to namenode via http://localhost:9870/fsck?ugi=hadoop&files=1&blocks=1&path=%2Facademic%2Finput
+FSCK started by hadoop (auth:SIMPLE) from /127.0.0.1 for path /academic/input at Sun Dec 06 07:47:30 UTC 2026
+
+/academic/input <dir>
+/academic/input/marks.csv 5561 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-602702462-172.17.0.2-1796543235830:blk_1073741825_1001 len=5561 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	5561 B
+ Total files:	1
+ Total blocks (validated):	1 (avg. block size 5561 B)
+ Minimally replicated blocks:	1 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Dec 06 07:47:30 UTC 2026 in 7 milliseconds
+
+
+The filesystem under path '/academic/input' is HEALTHY
+PASS: HDFS read-back is byte-identical to the source.
